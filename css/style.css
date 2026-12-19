@@ -122,7 +122,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   box-shadow: 0 1px 0 var(--plum-line); padding: 12px 0;
 }
 .nav__inner { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); display: flex; align-items: center; justify-content: space-between; }
-.nav__brand { text-decoration: none; display: flex; align-items: baseline; gap: 8px; }
+.nav__brand { text-decoration: none; display: flex; align-items: baseline; gap: 8px; flex-shrink: 0; white-space: nowrap; margin-right: 24px; }
 .nav__sig { font-family: var(--script); font-size: 2.3rem; line-height: 1; color: var(--gold); }
 .nav__last { font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; font-weight: 600; }
 .nav__links { display: flex; align-items: center; gap: 30px; }
@@ -559,7 +559,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .nav__links { gap: 20px; }
+  .nav__links { gap: 18px; }
+  .nav__links a { white-space: nowrap; font-size: .68rem; letter-spacing: .12em; }
+  .nav__links .nav__cta { padding: 9px 16px; }
   .badge--a { left: -20px; }
   .steps { grid-template-columns: repeat(3, 1fr); row-gap: 40px; }
   .creds { grid-template-columns: repeat(2, 1fr); }
